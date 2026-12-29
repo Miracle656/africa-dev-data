@@ -46,10 +46,10 @@ repadd Bitcoin https://github.com/Miracle656/Visual-Fork-Creator-Bitcoin-Regtest
 repadd Monad https://github.com/Miracle656/AutoNad
 repadd "0g Labs" https://github.com/Miracle656/0GX
 repadd pi-network https://github.com/Miracle656/PayPi
-repadd Unclassified https://github.com/Miracle656/ethereal-haven-13
-repadd Unclassified https://github.com/Miracle656/crosschain-yield-gateway
-repadd Unclassified https://github.com/Miracle656/pushwrapped
-repadd Unclassified https://github.com/Miracle656/universal_name_service
-repadd Unclassified https://github.com/Miracle656/pushapp
-repadd Unclassified https://github.com/Miracle656/leash
-repadd Unclassified https://github.com/Miracle656/Keystone
+repadd "Push Protocol (previously EPNS)" https://github.com/Miracle656/ethereal-haven-13
+repadd "Push Protocol (previously EPNS)" https://github.com/Miracle656/crosschain-yield-gateway
+repadd "Push Protocol (previously EPNS)" https://github.com/Miracle656/pushwrapped
+repadd "Push Protocol (previously EPNS)" https://github.com/Miracle656/universal_name_service
+repadd "Push Protocol (previously EPNS)" https://github.com/Miracle656/pushapp
+repadd Ethereum https://github.com/Miracle656/leash
+repadd Ethereum https://github.com/Miracle656/Keystone
